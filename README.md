@@ -34,9 +34,10 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=zcnovice&show_icons=true&theme=transparent&hide_border=true&title_color=6366F1&icon_color=6366F1" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/?username=zcnovice&layout=compact&theme=transparent&hide_border=true&title_color=6366F1&hide=powershell,inno%20setup" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=zcnovice&show_icons=true&theme=transparent&hide_border=true&title_color=6366F1&icon_color=6366F1&cache_seconds=3600" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/ username=zcnovice&layout=compact&theme=transparent&hide_border=true&title_color=6366F1&hide=powershell,inno%20setup&cache_seconds=3600" />
 </div>
+
 
 <div align="center">
   <img height="165" src="https://streak-stats.demolab.com?user=zcnovice&theme=transparent&hide_border=true&ring=6366F1&fire=F05138&currStreakLabel=6366F1&sideLabels=6366F1&currStreakNum=33737C&sideNums=33737C&dates=33737C" alt="GitHub Streak" />
