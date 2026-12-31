@@ -34,8 +34,8 @@
 ### 📊 GitHub Stats
 
 <div align="center">
-  <img height="165" src="https://github-stats-extended.vercel.app/api?username=zcnovice&show_icons=true&theme=transparent&hide_border=true&title_color=6366F1&icon_color=6366F1&cache_seconds=3600" />
-  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/ username=zcnovice&layout=compact&theme=transparent&hide_border=true&title_color=6366F1&hide=powershell,inno%20setup&cache_seconds=3600" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api?username=zcnovice&show_icons=true&theme=transparent&hide_border=true&title_color=6366F1&icon_color=6366F1&cache_seconds=13600" />
+  <img height="165" src="https://github-stats-extended.vercel.app/api/top-langs/ username=zcnovice&layout=compact&theme=transparent&hide_border=true&title_color=6366F1&hide=powershell,inno%20setup&cache_seconds=13600" />
 </div>
 
 
